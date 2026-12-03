@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> creating table</title>
+
+    <style>
+        table{
+            width: 80%;
+            background-color: #dddddd;
+            border: 1px, solid, black;
+            border-radius: 5px;
+        }
+
+        th,td{
+            border: 1px,solid, black;
+            border-radius: 10px;
+            border-style: dotted;
+            text-align: center;
+        }
+        tr:nth-child(even){
+            background-color: #ffffff;
+        }
+    </style>
+
+</head>
+<body>
+    <table>
+        <caption> List of Programming Languages </caption>
+        <tr>
+            <th> Languages </th>
+            <th> OOP? </th>
+            <th> Use </th>
+        </tr>
+        <tr>
+            <td> C </td>
+            <td> No </td>
+            <td> Web, Mobile </td>
+        </tr>
+        <tr>
+            <td>Python</td>
+            <td rowspan="2"> yes</td>
+            <td> Web, mobile, AI </td>
+        </tr>
+        <tr>
+            <td> Java </td>
+            <!--<td>yes</td>-->
+            <td> web, mobile, </td>
+        </tr>
+    </table>
+
+    <!--HTML ENTITI-->
+    
+    &copy; copy 
+    <p>&trade; appBrew</p>
+    <p>&trade; &reg; 2025 appBrew</p>
+    <p>&trade; &reg; 2025 appBrew</p>
+    <p>&trade; &reg; 2025 appBrew</p>
+</body>
+</html>

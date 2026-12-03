@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML FROMS</title>
+</head>
+<body>
+    <h1> HTML FROMS </h1>
+    <fieldset>
+        <legend> Personal Data </legend>
+        <form>
+            <label for="first_name">First Name </label> <br>
+            <input type="text" id="first_name" name="first_name" value="simpson"> <br>
+
+            <label for="email"> Email </label> <br>
+            <input type="text" id="Email" name="Email" value="Email"> <br>
+
+            <label for="Last_Name"> Last Name </label> <br>
+            <input type="text" id="Last_Name" name="Last_Name" value="Last_Name"> <br>
+            <input type="submit" value="submit">
+
+        </form>
+    </fieldset>
+
+    <fieldset>
+        <legend>Programming Language</legend>
+        <h4> Pick your favourite Programming Language </h4>
+    <form>
+        <input type="radio" id="Java" name="fav_lang" value="Java">
+        <label for="Java">Java</label> <br>
+
+        <input type="radio" id="Python" name="fav_lang" value="Python">
+        <label for="Python"> Python </label> <br>
+
+        <input type="radio" id="JavaScript" name="fav_lang" value="JavaScript">
+        <label for="JavaScript"> JavaScript </label> <br>
+    </form> 
+    </fieldset>
+    
+    <fieldset>
+        <legend> Transportation </legend>
+        <form action="/action_page.php" method="post" autocomplete="on">
+        <input type="checkbox" id="vehcle1" name="vehcle1" value="Areoplane">
+        <label for="vehcle1">Aeroplane</label> <br>
+        <input type="checkbox" id="vehcle2" name="vehcle2" value="car">
+        <label for="vehcle2">Car</label> <br>
+        <input type="checkbox" id="vehcle3" name="vehcle3" value="Rocket">
+        <label for="vehcle3">Rocket</label> <br>
+        <input type="checkbox" id="vehcle4" name="vehcle4" value="motorcycle">
+        <label for="vehcle4">motorcycle</label> <br>
+        <input type="submit" value="submit">
+
+        <h2>
+            API USE FOR BACKEND 4 MAJOR WAYS 
+            FOR GET THE DATA WILL SHOW IN THE URL 
+            FOR POST THE DATA WILL NOT SHOW ON THE URL
+            SVG
+        </h2>
+    </form>
+    </fieldset>
+
+    
+    <fieldset>
+        <legend>choose a car :</legend>
+        <from>
+        <label for="cars">choose a car : </label>
+        <select name="cars" id="cars" size="2" multiple>
+            <option value="toyota">Toyota</option>
+            <option value="BMW" selected>BMW</option>
+            <option value="Ford">Ford</option>
+            <option value="Audi">Audi</option>
+            <option value="Volvo">Volvo</option>
+        </select>
+        <textarea rows="10" cols="40"> 
+            This is a nice way to fill this form </textarea> <br>
+        <input type="submit">
+    </from> 
+    </fieldset>
+    
+
+        <input type="password">
+        <input type="date">
+        <input type="file">
+    
+        
+          <h2> SVG : scalable Vector Graphics </h2> 
+        <svg>
+            <circle cx="50" cy=50 r="50" stroke="green" stroke-width="4" fill="red"></circle>
+        </svg>
+
+        <svg width="400" height="120">
+            <rect x="10" y="10" width="200" height="100"
+            stroke="green" stroke-width="6" fill="glod"></rect>
+        </svg>
+
+        <svg width="300", height="200">
+            <polygon points="100, 10 40, 198 190, 78 10, 78 160, 198"
+            style="fill:lime;stroke:purple;stroke-width:5; fill-rule:evenodd;"/>
+        </svg>
+
+</body>
+</html>

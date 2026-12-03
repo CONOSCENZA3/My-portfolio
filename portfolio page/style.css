@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.body {
+    background-color: #11121a;
+    font-family: Arisl, sans-serif;
+    color: white;
+    padding: 30px 15px;
+}
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+.profile {
+    background-color: #1d1e29;
+    text-align: center;
+    padding: 45px 20px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+.profile img {
+    width: 135px;
+    height: 135px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 0 0 15px #ffc857;
+    margin-bottom: 20px;
+}
+.profile h1 {
+    color: #ffc857;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+/* .profile p {
+    color: #d0d0do;
+    font-size: 15px;
+    letter-spacing: 3px;
+    font-weight: bold;
+} */
+.about {
+    background-color: #1d1e29;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+h2 {
+    color: #ffc857;
+    font-size: 25px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #444653;
+    padding-bottom: 12px;
+}
+.about p {
+    color: #eeeeee;
+    font-size: 16px;
+    line-height: 1.8;
+}
+.skills {
+    background-color: #1d1e29;
+    padding: 30px;
+    border-radius: 15px;
+}
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0px;
+}
+.skills-list span {
+    background-color: #394c60;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+    text-spacing-trim: space-all;
+}
+.skills-list span:hover {
+    background-color: #ffc857;
+    color: #11121a;
+    transform: translateY(-3px);
+}
+.projects h2 {
+    margin-bottom: 20px;
+}
+.projects-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.projects-card {
+    background-color: #292b36;
+    padding: 25px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.projects-card p {
+    color: #eeeeee;
+    font-size: 15px;
+    line-height: 1.7;
+}
+.projects-card:hover {
+    background-color: #343744;
+    transform: translateY(-3px);
+}
